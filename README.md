@@ -14,53 +14,20 @@ I first analyzed this dataset in Excel, then rebuilt it from scratch in Power BI
 
 237 of 1,470 employees left, a 16.1% attrition rate. Every chart title is a plain sentence that says what to notice, so a reader gets the point without reading the axes.
 - **Job role:** Sales representatives leave at 39.8%, far above any other role (laboratory technicians 23.9%, human resources 23.1%). Research directors leave least (2.5%).
-
-  <img src="screenshots/charts/overview_roles.png" alt="Attrition by job role" width="520">
-
 - **Overtime:** 30.5% of people working overtime left, against 10.4% of those who do not.
-
-  <img src="screenshots/charts/overview_overtime.png" alt="Attrition by overtime" width="520">
-
 - **Age:** employees under 25 leave at 39.2%; the rate drops to about 10% between 35 and 54.
-
-  <img src="screenshots/charts/overview_age.png" alt="Attrition by age band" width="520">
-
 - **Pay:** 54.5% of people earning under $2K left, and the rate keeps falling as income rises (3.8% at $15K+).
-
-  <img src="screenshots/charts/overview_income.png" alt="Attrition by income band" width="520">
-
 - **Tenure:** 34.9% of people in their first year left, falling to 8.1% after 11 years.
-
-  <img src="screenshots/charts/overview_tenure.png" alt="Attrition by tenure" width="520">
-
 - **Department:** Sales loses 20.6% of its people, Human Resources 19.0%, Research & Development 13.8%.
-
-  <img src="screenshots/charts/overview_department.png" alt="Attrition by department" width="520">
-
 - **KPI cards:** employees, leavers, attrition rate and the average monthly income of leavers ($4,787).
-
-  <img src="screenshots/charts/overview_kpis.png" alt="KPI cards" width="520">
 
 
 ### Page 2: Why are they leaving?
 ![Drivers](screenshots/Drivers.png)
-
 - **Five job conditions compared:** attrition with and without overtime (30.5% vs 10.4%), two years or less at the company (29.8% vs 12.0%), income under $3,000 (28.6% vs 11.5%), frequent travel (24.9% vs 14.1%) and no stock options (24.4% vs 9.9%).
-
-  <img src="screenshots/charts/drivers_factors.png" alt="Attrition with and without each factor" width="520">
-
 - **Where factors combine:** a heatmap of job role by overtime shows sales representatives who work overtime leave at 66.7%.
-
-  <img src="screenshots/charts/drivers_heatmap.png" alt="Job role by overtime heatmap" width="520">
-
 - **Survey scores:** for environment satisfaction, job involvement, job satisfaction and work-life balance, the lowest score has the highest attrition every time (25.4%, 33.7%, 22.8% and 31.3%).
-
-  <img src="screenshots/charts/drivers_survey.png" alt="Attrition by survey score" width="520">
-
 - **Pay curve:** attrition drops quickly as income rises, from 54.5% under $2K to single digits around $5-6K.
-
-  <img src="screenshots/charts/drivers_income.png" alt="Attrition by income band" width="520">
-
 - **Colors with a job:** amber marks the group to look at, gray is the comparison.
 
 ### Page 3: Who is at risk next?
@@ -68,20 +35,9 @@ I first analyzed this dataset in Excel, then rebuilt it from scratch in Power BI
 
 A simple risk score counts how many of the five conditions apply to a person. Three or more is high risk.
 - **130 current employees (10.5%)** are high risk. Historically 46.7% of people with that profile left, and 114 of the 237 leavers were flagged.
-
-  <img src="screenshots/charts/risk_kpis.png" alt="Risk KPI cards" width="520">
-
 - **The score works:** attrition climbs from 4.9% at zero factors to 7.0%, 19.0%, 39.6%, 69.8% and 88.9% at five.
-
-  <img src="screenshots/charts/risk_factors.png" alt="Attrition by number of risk factors" width="520">
-
 - **Where the risk sits:** research scientists (52) and laboratory technicians (30) make up most of the high-risk group, then sales representatives (16).
-
-  <img src="screenshots/charts/risk_roles.png" alt="High-risk employees by role" width="520">
-
 - **Watchlist table:** lists each high-risk person by role, department, monthly income, risk factors and employee ID, so HR can act on the number.
-
-  <img src="screenshots/charts/risk_watchlist.png" alt="Watchlist table" width="520">
 
 
 ### Page 4: Can you trust these numbers?
@@ -91,8 +47,6 @@ Twelve data checks computed inside the model. All 12 pass.
 - **Data quality:** unique employee IDs, no missing monthly income, attrition is always Yes or No, income above zero.
 - **Totals add up:** current plus left equals all employees (1,233 + 237 = 1,470), and high plus other risk groups equal all leavers (114 + 123 = 237).
 - **Matches Excel:** employee count (1,470), leavers (237), attrition rate (16%) and average monthly income ($6,503) agree with my original Excel dashboard.
-
-  <img src="screenshots/charts/checks_table.png" alt="The 12 data checks" width="520">
 
 
 ### Key findings
